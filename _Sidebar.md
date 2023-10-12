@@ -2,10 +2,10 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about">about</a>
+      <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/about">about</a>
     </li>
     <li>
-      <a href="#page2">page2</a>
+      <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/page2">page2</a>
     </li>
   </ol>
 </details>
