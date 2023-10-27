@@ -23,6 +23,10 @@ The main menu is a feature that allows players to access and interact with a men
 
 ## Improved Movement
 
-<p> Players now have more control over their character, with the addition of diagonal movement. This makes the movement feel more fluid and natural, providing a better overall gameplay experience.
+<p> Players now have more control over their character, with the addition of diagonal movement. This makes the movement feel more fluid and natural, providing a better overall gameplay experience.</p>
+
+## Conversational Enemies
+The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
+
 
 ## Example Header 3
