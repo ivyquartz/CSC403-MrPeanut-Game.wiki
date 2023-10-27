@@ -7,4 +7,5 @@
 <p> This is an exciting RPG that takes players on an adventure through a dungeon with three bosses. Players must conquer these bosses to rank up and achieve victory. The bosses, Poison Packet, Cheeto Man, and Kool Aid Man, must be defeated in a sequential pathway in order to successfully overcome them -- can you? </p>
 
 ### &nbsp;&nbsp;&nbsp; What is an RPG?
-<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RPGs (role-playing games) are a genre of video games where players control characters who embark on quests and develop their abilities and skills over time </p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RPGs (role-playing games) are a genre of video games where players control characters who embark on quests and </p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; develop their abilities and skills over time </p>
