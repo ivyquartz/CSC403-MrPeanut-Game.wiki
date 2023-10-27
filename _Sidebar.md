@@ -13,9 +13,11 @@
     <li>
       <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features">Features</a>
       <ul>
-        <li><a href="#Example-Header-1">Main-Menu</a></li>
-        <li><a href="#Example-Header-2">Create-New-Saves</a></li>
-        <li><a href="#Example-Header-3">Load-Existing-Saves</a></li>
+        <li><a href="#Main-Menu">Main-Menu</a></li>
+        <li><a href="#Create-New-Saves">Create-New-Saves</a></li>
+        <li><a href="#Load-Existing-Saves">Load-Existing-Saves</a></li>
+        <li><a href="#Boss-Progression">Boss-Progression</a></li>
+        <li><a href="#Improved-Movement">Improved-Movement</a></li>
       </ul>
     </li>
   </ol>
