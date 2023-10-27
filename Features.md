@@ -28,5 +28,10 @@ The main menu is a feature that allows players to access and interact with a men
 ## Conversational Enemies
 The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
 
+## Fleeing during battles
+<p> When the player is engaged in battle. They are presented with an additional action called "Flee" that, when clicked, allows players to leave during a battle if they are low on health or change their mind about fighting.
+
+## Battle form cosmetic overhaul
+<p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
 
 ## Example Header 3
