@@ -30,7 +30,13 @@ The main menu is a feature that allows players to access and interact with a men
 The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
 
 ### Logical Flow
+- This is done using the OpenAI chat completions API the request and response structures/format are [detailed here in the OpenAI API Reference](https://platform.openai.com/docs/api-reference/chat/create)
+- To interact with the API, a library called Refit by ReactiveUI was used. The structure for creating an API is [detailed here in the first section of the ReadMe](https://github.com/reactiveui/refit#refit-the-automatic-type-safe-rest-library-for-net-core-xamarin-and-net)
+    - The method used for using automatic serialization and deserialization to query with a custom class and translate responses to a custom class is [detailed here](https://github.com/reactiveui/refit#dynamic-querystring-parameters)
+
 ![OpenAI_Integration_Chat_Diagram](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/dc7d55e2-7345-4e01-8a22-d69b408717af)
+
+
 
 
 ## Fleeing during battles
