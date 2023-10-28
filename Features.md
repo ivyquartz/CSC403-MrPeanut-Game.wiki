@@ -26,16 +26,18 @@ The main menu is a feature that allows players to access and interact with a men
 <p> Players now have more control over their character, with the addition of diagonal movement. This makes the movement feel more fluid and natural, providing a better overall gameplay experience.</p>
 
 ## Conversational Enemies
+### Usage
 The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
+
+### Logical Flow
+![OpenAI_Integration_Chat_Diagram](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/dc7d55e2-7345-4e01-8a22-d69b408717af)
+
 
 ## Fleeing during battles
 <p> When the player is engaged in battle. They are presented with an additional action called "Flee" that, when clicked, allows players to leave during a battle if they are low on health or change their mind about fighting.
 
 ## Battle form cosmetic overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
-
-![278762146-568138e6-5daa-4230-8a11-89a872aabe8d](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/7beb24bd-e3a3-4589-b291-ff2a4d024a48)
-
-
+<img width="800px" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/7beb24bd-e3a3-4589-b291-ff2a4d024a48">
 
 ## Example Header 3
