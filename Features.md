@@ -35,6 +35,10 @@ The main menu is a feature that allows players to access and interact with a men
 
 <p> Players are able to collect coins while progressing through the game. This will be shown as a small counter in the upper lefthand corner, giving players an objective to complete. </p> 
 
+## Game Music
+
+<p> Players can listen to an epic soundtrack when progressing through the game! There are different themes for battles, the overworld, and the final boss battle. </p>
+
 ## Conversational Enemies
 ### Usage
 The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
