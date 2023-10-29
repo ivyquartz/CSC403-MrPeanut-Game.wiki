@@ -31,6 +31,10 @@ The main menu is a feature that allows players to access and interact with a men
 
 <p> Players now have more control over their character, with the addition of diagonal movement. This makes the movement feel more fluid and natural, providing a better overall gameplay experience.</p>
 
+## Coin Collectables 
+
+<p> Players are able to collect coins while progressing through the game. This will be shown as a small counter in the upper lefthand corner, giving players an objective to complete. </p> 
+
 ## Conversational Enemies
 ### Usage
 The player can have natural language conversations with enemies! Your chat history will be tracked as the dialogue goes on. When you exit a battle, the conversation will end.
@@ -44,6 +48,9 @@ The player can have natural language conversations with enemies! Your chat histo
 
 ## Fleeing During Battles
 <p> When the player is engaged in battle. They are presented with an additional action called "Flee" that, when clicked, allows players to leave during a battle if they are low on health or change their mind about fighting.
+
+## Player Death
+<p> If the player falls below 0 hp and tries to attack again, they will be killed and met with a "Game Over" screen. This will force the player to stop progression and exit the game. </p>
 
 ## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
