@@ -18,6 +18,6 @@
 ### Instances
 <p> All references to players and enemies are now handled through instances of Player and Enemy, both of which are contained in the Game instance. This allows for better management and interaction between players, enemies, and the game world. </p>
 
-Bug Fixes
+### Bug Fixes
 
 <p>- Kool-Aid man doesn't show up, but there is still a Collider there</p> <p>- Main menu stays open while playing the game</p> <p>- Chat window is covering up the Boss Battle splash screen</p> <p>- Boss battle splash screen doesn't disappear</p> <p>- Movement doesn't work correctly after exiting a battle</p>
