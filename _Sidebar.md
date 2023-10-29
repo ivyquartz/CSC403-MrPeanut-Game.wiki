@@ -2,9 +2,6 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Home">Home</a>
-    </li>
-    <li>
       <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/About">About</a>
     </li>
     <li>
