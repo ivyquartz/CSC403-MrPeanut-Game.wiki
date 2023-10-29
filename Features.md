@@ -8,13 +8,19 @@ The main menu is a feature that allows players to access and interact with a men
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The main menu window form includes three options for the players to choose from: "New", "Continue", and "Exit". </p>
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; These options allow users to create new save files, load existing save files, or exit the game. </p>
 
+![Screenshot (217)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/23a19602-a7bd-4c71-9adb-60e78068a65d)
+
 ## Create New Saves
 
 <p> Players may create new adventures for themselves with this feature. This feature is accessed from the main menu's "New" option. When the player selects the "New" option, the game prompts them to enter a name for the new save file. Once the name is entered, the game creates a new save file and saves the current state of the game.</p>
 
+![Screenshot (218)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/f1b6de34-cad7-4340-9005-462ab48e674b)
+
 ## Load Existing Saves
 
 <p> Players may continue their adventures with this feature. When the player selects the "Continue" option from the main menu, the game presents them with a list of available save files. The player can then select a save file to load, and the game loads the saved data and restores the game state. </p>
+
+![Screenshot (219)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/2c5fb996-26d1-4da0-a62d-d942913e3fcd)
 
 ## Boss Progression
 
@@ -36,13 +42,10 @@ The player can have natural language conversations with enemies! Your chat histo
 
 ![OpenAI_Integration_Chat_Diagram](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/dc7d55e2-7345-4e01-8a22-d69b408717af)
 
-
-
-
-## Fleeing during battles
+## Fleeing During Battles
 <p> When the player is engaged in battle. They are presented with an additional action called "Flee" that, when clicked, allows players to leave during a battle if they are low on health or change their mind about fighting.
 
-## Battle form cosmetic overhaul
+## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
 <img width="800px" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/7beb24bd-e3a3-4589-b291-ff2a4d024a48">
 
