@@ -9,3 +9,5 @@
 ### &nbsp;&nbsp;&nbsp; What is an RPG?
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RPGs (role-playing games) are a genre of video games where players control characters who embark on quests and </p>
 <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; develop their abilities and skills over time </p>
+
+![Screenshot (220)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/8a8a6ff9-30c5-4392-b1e9-f16313841506)
