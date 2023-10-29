@@ -23,6 +23,12 @@
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Load-Existing-Saves">Load-Existing-Saves</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Boss-Progression">Boss-Progression</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Improved-Movement">Improved-Movement</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Coin-Collectibles">Coin Collectibles</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Game-Music">Game Music</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Conversational-Enemies">Conversational Enemies</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Fleeing-During-Battles">Fleeing During Battles</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Player-Death">Player Death</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Battle-Form-Cosmetic-Overhaul">Battle Form Cosmetic Overhaul</a></li>
       </ul>
     </li>
   </ol>
