@@ -51,6 +51,8 @@ The player can have natural language conversations with enemies! Your chat histo
 
 ## Player Death
 <p> If the player falls below 0 hp and tries to attack again, they will be killed and met with a "Game Over" screen. This will force the player to stop progression and exit the game. </p>
+<img width="968" alt="death" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80427077/c46acf70-583b-4939-9621-000fe4e8d3b9">
+
 
 ## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
