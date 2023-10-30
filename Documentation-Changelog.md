@@ -10,6 +10,15 @@
 <p> Players will now be greeted with a start menu upon entering the game. New characters can be made, and existing ones can be chosen. Data is updated and stored accordingly.
 </p>
 
+## In Game Music
+<p> Implemented the default sound player (that was used for final battle sound effect) and added in game music for the over world, battles, boss, and if the player dies. </p>
+
+## Coin Collectables
+<p> Added coins and a coin counter for players to collect. Coins are regenerated on save reloads for extra points for returning players. </p>
+
+## Player Death Screen
+<p> If the player reaches 0hp and tries to attack again, the game will end and they will be forced to quit. Previously, they could walk around the level and would be stuck. </p>
+
 ## Updates
 
 ### Added Controller
