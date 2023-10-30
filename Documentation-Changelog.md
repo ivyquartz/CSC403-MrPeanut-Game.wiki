@@ -19,6 +19,9 @@
 ## Player Death Screen
 <p> If the player reaches 0hp and tries to attack again, the game will end and they will be forced to quit. Previously, they could walk around the level and would be stuck. </p>
 
+## Conversational Enemies
+The player can have a conversation with any enemy using the GPT-3.5 model. An API interface was added for the OpenAI API to accomplish this.
+
 ## Updates
 
 ### Added Controller
