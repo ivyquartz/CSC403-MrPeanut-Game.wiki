@@ -65,6 +65,8 @@ The player can have natural language conversations with enemies! Your chat histo
 
 ## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
-<img width="800px" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/7beb24bd-e3a3-4589-b291-ff2a4d024a48">
+
+![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/e05c84d6-f8f7-425a-9351-86581990d0cc)
+
 
 ## Example Header 3
