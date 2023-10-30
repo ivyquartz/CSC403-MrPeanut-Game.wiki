@@ -26,6 +26,11 @@ The main menu is a feature that allows players to access and interact with a men
 
 <p> Boss progression has been added to create a sense of accomplishment and challenge to the game. It allows players to progress through the game by defeating bosses. Each boss represents a milestone in the game's progression. </p>
 
+## Quick-Start Menu
+
+<p>
+A quick-start menu may be accessed in the overworld by pressing the ENTER key. This will provide the player with a save option to update his or her progress.
+</p>
 
 ## Improved Movement
 
