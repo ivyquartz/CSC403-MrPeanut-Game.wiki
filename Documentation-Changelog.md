@@ -1,3 +1,66 @@
+# Version 2.0.0 Changelog
+
+## New Features
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+### Feature
+<p> 
+
+</p>
+
+## Updates
+
+### Update
+<p> 
+
+</p>
+
+### Update
+<p> 
+
+</p>
+
+## Bug Fixes
+
+### Bug
+<p> 
+
+</p>
+
+### Bug
+<p> 
+
+</p>
+
 # Version 1.5.0 Changelog
 
 ## New Features
@@ -10,16 +73,16 @@
 <p> Players will now be greeted with a start menu upon entering the game. New characters can be made, and existing ones can be chosen. Data is updated and stored accordingly.
 </p>
 
-## In Game Music
+### In-Game Music
 <p> Implemented the default sound player (that was used for final battle sound effect) and added in game music for the over world, battles, boss, and if the player dies. </p>
 
-## Coin Collectables
+### Coin Collectables
 <p> Added coins and a coin counter for players to collect. Coins are regenerated on save reloads for extra points for returning players. </p>
 
-## Player Death Screen
+### Player Death Screen
 <p> If the player reaches 0hp and tries to attack again, the game will end and they will be forced to quit. Previously, they could walk around the level and would be stuck. </p>
 
-## Conversational Enemies
+### Conversational Enemies
 The player can have a conversation with any enemy using the GPT-3.5 model. An API interface was added for the OpenAI API to accomplish this.
 
 ## Updates
@@ -30,6 +93,6 @@ The player can have a conversation with any enemy using the GPT-3.5 model. An AP
 ### Instances
 <p> All references to players and enemies are now handled through instances of Player and Enemy, both of which are contained in the Game instance. This allows for better management and interaction between players, enemies, and the game world. </p>
 
-### Bug Fixes
+## Bug Fixes
 
 <p>- Kool-Aid man doesn't show up, but there is still a Collider there</p> <p>- Main menu stays open while playing the game</p> <p>- Chat window is covering up the Boss Battle splash screen</p> <p>- Boss battle splash screen doesn't disappear</p> <p>- Movement doesn't work correctly after exiting a battle</p>
