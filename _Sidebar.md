@@ -7,6 +7,12 @@
     <li>
       <a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog">Documentation Changelog</a>
       <ul>
+        <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#Version-2.0.0-Changelog">Version 2.0.0 Changelog</a></li>
+        <ul>
+          <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#New-Features">New Features</a></li>
+          <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#Updates">Updates</a></li>
+          <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#Bug-Fixes">Bug Fixes</a></li>
+        </ul>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#Version-1.5.0-Changelog">Version 1.5.0 Changelog</a></li>
         <ul>
           <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Documentation-Changelog#New-Features">New Features</a></li>
