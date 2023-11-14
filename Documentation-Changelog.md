@@ -49,12 +49,10 @@
 
 ## Bug Fixes
 
-### Performance
-<p> Performance was drastically overhauled in this update, with added functions designed specifically to dispose unused assets, etc, allowing for a cleaner experience for the player.
+<p> - Performance was drastically overhauled in this update, with added functions designed specifically to dispose unused assets, etc, allowing for a cleaner experience for the player.
 </p>
 
-### Bug
-<p> 
+<p> - Example
 
 </p>
 
