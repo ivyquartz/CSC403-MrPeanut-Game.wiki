@@ -2,9 +2,8 @@
 
 ## New Features
 
-### Feature
-<p> 
-
+### New Dungeons for Every Adventure
+<p> A dungeon class was added to create unique dungeons for every adventure. In this way, no two playthroughs will have the same rooms, enemies, or coins! The player will have to strategize the conquer his or her enemies and achieve victory.
 </p>
 
 ### Feature
@@ -39,9 +38,8 @@
 
 ## Updates
 
-### Update
-<p> 
-
+### Controller Updated to Support Dungeon Saving
+<p> Previously, saves did not account for the new dungeon structure, so an overhaul to the code was done to ensure that user progress would be conserved regardless of his or her progress or position in the dungeon.
 </p>
 
 ### Update
@@ -51,9 +49,8 @@
 
 ## Bug Fixes
 
-### Bug
-<p> 
-
+### Performance
+<p> Performance was drastically overhauled in this update, with added functions designed specifically to dispose unused assets, etc, allowing for a cleaner experience for the player.
 </p>
 
 ### Bug
