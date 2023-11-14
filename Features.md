@@ -5,22 +5,22 @@ The main menu is a feature that allows players to access and interact with a men
 </p>
 
 ### &nbsp;&nbsp;&nbsp; Main-Menu Options
-<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The main menu window form includes three options for the players to choose from: "New", "Continue", and "Exit". </p>
-<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; These options allow users to create new save files, load existing save files, or exit the game. </p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The main menu window form includes four options for the players to choose from: "New", "Continue", "Exit", and "Cosmetics." </p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; These options allow users to create new save files, load existing save files, exit the game, or enter the cosmetics shop to choose their character and accessories. </p>
 
-![Screenshot (217)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/23a19602-a7bd-4c71-9adb-60e78068a65d)
+![Screenshot (227)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/d1eed160-6752-47d6-9024-d25e7c2cac48)
 
 ## Create New Saves
 
 <p> Players may create new adventures for themselves with this feature. This feature is accessed from the main menu's "New" option. When the player selects the "New" option, the game prompts them to enter a name for the new save file. Once the name is entered, the game creates a new save file and saves the current state of the game.</p>
 
-![Screenshot (218)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/f1b6de34-cad7-4340-9005-462ab48e674b)
+![Screenshot (228)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/b30e984a-af1a-42f6-813d-8480d59c0d3e)
 
 ## Load Existing Saves
 
 <p> Players may continue their adventures with this feature. When the player selects the "Continue" option from the main menu, the game presents them with a list of available save files. The player can then select a save file to load, and the game loads the saved data and restores the game state. </p>
 
-![Screenshot (219)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/2c5fb996-26d1-4da0-a62d-d942913e3fcd)
+![Screenshot (229)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/11f882bf-b2ae-4bf5-a5b9-0fe1c3de2a5e)
 
 ## Boss Progression
 
@@ -36,13 +36,18 @@ A quick-start menu may be accessed in the overworld by pressing the ENTER key. T
 
 <p> Players now have more control over their character, with the addition of diagonal movement. This makes the movement feel more fluid and natural, providing a better overall gameplay experience.</p>
 
+## Dynamic Generation of Dungeons
+
+<p> Every adventure will offer its own unique experience now, with dungeons generated at start-up with a random number of rooms, enemies, and coins.
+</p>
+
 ## Coin Collectables 
 
-<p> Players are able to collect coins while progressing through the game. This will be shown as a small counter in the upper lefthand corner, giving players an objective to complete. </p> 
+<p> Players are able to collect coins while progressing through the game. This will be shown as a small counter in the upper left-hand corner. </p> 
 
 ## Game Music
 
-<p> Players can listen to an epic soundtrack when progressing through the game! There are different themes for battles, the overworld, and the final boss battle. </p>
+<p> Players can listen to an epic soundtrack while exploring the dungeon. There are different themes for battles, the overworld, and boss battles. </p>
 
 ## Conversational Enemies
 ### Usage
@@ -62,11 +67,9 @@ The player can have natural language conversations with enemies! Your chat histo
 <p> If the player falls below 0 hp and tries to attack again, they will be killed and met with a "Game Over" screen. This will force the player to stop progression and exit the game. </p>
 <img width="968" alt="death" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80427077/c46acf70-583b-4939-9621-000fe4e8d3b9">
 
-
 ## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
 
 ![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/e05c84d6-f8f7-425a-9351-86581990d0cc)
-
 
 ## Example Header 3
