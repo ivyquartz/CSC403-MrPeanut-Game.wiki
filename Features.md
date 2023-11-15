@@ -23,8 +23,14 @@ The main menu is a feature that allows players to access and interact with a men
 ![Screenshot (229)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/11f882bf-b2ae-4bf5-a5b9-0fe1c3de2a5e)
 
 ## Cosmetics Shop
-Selecting "Cosmetics" from the main menu allows the user to choose a hat (or lack there of) for their character! On this screen you'll also find the Character Selection
+Selecting "Cosmetics" from the main menu allows the user to choose a hat (or lack there of) for their character! On this screen you'll also find the Character Selection.
+### Logical Flow
+- The hats and their data are both stored in the CosmeticsResources.resx file. 
+    - The images are stored with the naming scheme: "hat_{hatName}_image"
+    - Their default data is stored as JSON serialized Hat.cs objects with the naming scheme: "hat_{hatName}"
+- When the cosmetics shop is left, a playerImage.png is saved into the Saves folder which is used to render the player in the game with their customized cosmetics
 
+### Screenshot
 ![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/0d1d429e-d9f7-48ac-8767-7b3551f3cabf)
 
 
