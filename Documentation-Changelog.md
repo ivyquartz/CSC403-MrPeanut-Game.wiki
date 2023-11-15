@@ -41,10 +41,12 @@
 <p> Previously, saves did not account for the new dungeon structure, so an overhaul to the code was done to ensure that user progress would be conserved regardless of his or her progress or position in the dungeon.
 </p>
 
-### Update
-<p> 
-
+### Chat History
+<p> Chats will now be saved between the player and enemies. If the player decides to leave and come back, if they chat again, the previous dialogue will show.
 </p>
+
+### Enemies
+<p> There are now more enemies that the player will encounter to fight. The logic of battle is the same, but now they will have randomized names and there are two new enemy images: Hot Sauce Bottle and the Hamburglar.
 
 ## Bug Fixes
 
