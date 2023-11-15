@@ -15,26 +15,6 @@ It'd be really cool if you could put a hat on your character, right? Now you can
 <p> In the cosmetics shop, click choose character to choose what character you would want to be! We have many options including Grimace, Pepsi Man, Dr Phil, and the classic Mr Peanut, (but now he's bald)!
 </p>
 
-### Feature
-<p> 
-
-</p>
-
-### Feature
-<p> 
-
-</p>
-
-### Feature
-<p> 
-
-</p>
-
-### Feature
-<p> 
-
-</p>
-
 ## Updates
 
 ### Controller Updated to Support Dungeon Saving
@@ -46,15 +26,14 @@ It'd be really cool if you could put a hat on your character, right? Now you can
 </p>
 
 ### Enemies
-<p> There are now more enemies that the player will encounter to fight. The logic of battle is the same, but now they will have randomized names and there are two new enemy images: Hot Sauce Bottle and the Hamburglar.
+<p> There are now more enemies that the player will encounter to fight. Fret not, though -- the battle logic hasn't changed! Their stats differ from previous enemies' stats, adding variety to the player's adventure </p>.
+
+### Make Peace with Adversaries
+<p> Leverage the previously integrated chat feature with ChatGPT to negotiate peace with your adversaries! Engage in diplomatic conversations to persuade them to abandon hostilities and triumph over the dungeon through diplomacy instead of brute force. </p>.
 
 ## Bug Fixes
 
 <p> - Performance was drastically overhauled in this update, with added functions designed specifically to dispose unused assets, etc, allowing for a cleaner experience for the player.
-</p>
-
-<p> - Example
-
 </p>
 
 # Version 1.5.0 Changelog
