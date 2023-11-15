@@ -37,6 +37,7 @@
 <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Making-Peace-With-Enemies">Making Peace With Enemies</a></li>
 <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Fleeing-During-Battles">Fleeing During Battles</a></li>
 <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Player-Death">Player Death</a></li>
+<li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Enemy-Death">Enemy Death</a></li>
 <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Battle-Form-Cosmetic-Overhaul">Battle Form Cosmetic Overhaul</a></li>
       </ul>
     </li>
