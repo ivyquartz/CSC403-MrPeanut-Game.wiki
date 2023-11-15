@@ -27,6 +27,8 @@
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Main-Menu">Main-Menu</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Create-New-Saves">Create New Saves</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Load-Existing-Saves">Load Existing Saves</a></li>
+        <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#cosmetics-shop">Cosmetics Shop</a></li>
+        <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#character-selection">Character Selection</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Boss-Progression">Boss Progression</a></li>
 <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Quick-Start-Menu">Quick Start Menu</a></li>
         <li><a href="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/wiki/Features#Improved-Movement">Improved Movement</a></li>
