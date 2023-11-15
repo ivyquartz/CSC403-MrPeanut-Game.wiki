@@ -53,7 +53,7 @@ A quick-start menu may be accessed in the overworld by pressing the ENTER key. T
 <p> Every adventure will offer its own unique experience now, with dungeons generated at start-up with a random number of rooms, enemies, and coins.
 </p>
 
-## Coin Collectables 
+## Coin Collectibles 
 
 <p> Players are able to collect coins while progressing through the game. This will be shown as a small counter in the upper left-hand corner. </p> 
 
