@@ -25,6 +25,9 @@ The main menu is a feature that allows players to access and interact with a men
 ## Cosmetics Shop
 Selecting "Cosmetics" from the main menu allows the user to choose a hat (or lack there of) for their character! On this screen you'll also find the Character Selection
 
+![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/0d1d429e-d9f7-48ac-8767-7b3551f3cabf)
+
+
 ## Character Selection
 
 <p> When in the cosmetics shop, if the user selects "Choose Character", they will be put into the character customize menu and will be able to select which character they would like to play. Their options include Grimace, Mr. Peanut, Dr. Phil, and Pepsi Man. </p>
