@@ -6,13 +6,13 @@
 <p> A dungeon class was added to create unique dungeons for every adventure. In this way, no two playthroughs will have the same rooms, enemies, or coins! The player will have to strategize the conquer his or her enemies and achieve victory.
 </p>
 
-### Character Selection
-<p> Once the game starts, you will now be prompted to choose what character you would want to be! We have many options including Grimace, Pepsi Man, Dr Phil, and the classic Mr Peanut!
+### Cosmetics Shop
+<p> 
+It'd be really cool if you could put a hat on your character, right? Now you can! We have many options to select from, but don't worry if you don't want to wear a hat, you can also be bald!
 </p>
 
-### Feature
-<p> 
-
+### Character Selection
+<p> In the cosmetics shop, click choose character to choose what character you would want to be! We have many options including Grimace, Pepsi Man, Dr Phil, and the classic Mr Peanut, (but now he's bald)!
 </p>
 
 ### Feature
