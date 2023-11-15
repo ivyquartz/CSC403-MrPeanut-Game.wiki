@@ -60,6 +60,16 @@ The player can have natural language conversations with enemies! Your chat histo
 
 ![OpenAI_Integration_Chat_Diagram](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/26045099/dc7d55e2-7345-4e01-8a22-d69b408717af)
 
+## Making Peace With Enemies
+### Usage
+The player can utilize the OpenAI chat completions to naturally talk to an enemy and convince them not to fight! This effectively "defeats" the enemy and offers a fun and interesting way to end battles other than mindlessly clicking attack.
+
+### Logic
+The peace-making feature utilizes OpenAI "tools" for chat completions. These tools basically allow the AI to execute a function when it determines that certain conditions provided by the developer have been met. The tools are nested in the chat completion query for every chat sent. These tools contain function names, parameters, and descriptions. The function I created is called makePeace and one of the parameters contains the AI's final response when it determines that peace conditions have been agreed on by both parties. As the AI is not perfect, strange occurrences can happen where it believes the conditions have been met before peace has properly been established. But most of the time the negotiations for peace are hilarious and entertaining!
+
+![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/6a82c24b-5386-434f-ba39-20b0b253d377)
+
+
 ## Fleeing During Battles
 <p> When the player is engaged in battle. They are presented with an additional action called "Flee" that, when clicked, allows players to leave during a battle if they are low on health or change their mind about fighting.
 
@@ -67,9 +77,14 @@ The player can have natural language conversations with enemies! Your chat histo
 <p> If the player falls below 0 hp and tries to attack again, they will be killed and met with a "Game Over" screen. This will force the player to stop progression and exit the game. </p>
 <img width="968" alt="death" src="https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80427077/c46acf70-583b-4939-9621-000fe4e8d3b9">
 
+## Enemy Death
+### Usage
+When the player defeats an enemy in battle, the enemy's image and label disappear from the battle form. The battle cannot be entered anymore and this is progress is kept through saves.
+
+### Logic
+A new function was created in the Level Form that hides the enemy image and label when the enemy's hp hits 0 or the AI calls the makePeace function.
+
 ## Battle Form Cosmetic Overhaul
 <p> When the player engages in a battle, the pop-up battle form now clips the white background behind the player and enemy characters. The battle form background also features a new brick battleground area. In addition, the chat history window has been made transparent in order to show off the new battle background.
 
 ![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80854811/e05c84d6-f8f7-425a-9351-86581990d0cc)
-
-## Example Header 3
