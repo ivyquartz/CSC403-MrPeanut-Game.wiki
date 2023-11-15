@@ -6,9 +6,8 @@
 <p> A dungeon class was added to create unique dungeons for every adventure. In this way, no two playthroughs will have the same rooms, enemies, or coins! The player will have to strategize the conquer his or her enemies and achieve victory.
 </p>
 
-### Feature
-<p> 
-
+### Character Selection
+<p> Once the game starts, you will now be prompted to choose what character you would want to be! We have many options including Grimace, Pepsi Man, Dr Phil, and the classic Mr Peanut!
 </p>
 
 ### Feature
