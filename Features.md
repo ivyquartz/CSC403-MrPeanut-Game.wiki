@@ -22,6 +22,12 @@ The main menu is a feature that allows players to access and interact with a men
 
 ![Screenshot (229)](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/69388380/11f882bf-b2ae-4bf5-a5b9-0fe1c3de2a5e)
 
+## Character Selection
+
+<p> Players can now change the image of the main character. When the player selects "Cosmetics" in the main menu, they will be put into the character customize menu and will be able to select which character they would like to play. Their options include Grimace, Mr. Peanut, Dr. Phil, and Pepsi Man. </p>
+
+![image](https://github.com/ChrispyPeaches/Fall2020_CSC403_Project/assets/80427077/e2e51f6f-1aac-4c90-a586-16f757fc4cff)
+
 ## Boss Progression
 
 <p> Boss progression has been added to create a sense of accomplishment and challenge to the game. It allows players to progress through the game by defeating bosses. Each boss represents a milestone in the game's progression. </p>
