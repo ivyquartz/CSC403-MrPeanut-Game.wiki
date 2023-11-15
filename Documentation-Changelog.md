@@ -26,10 +26,10 @@ It'd be really cool if you could put a hat on your character, right? Now you can
 </p>
 
 ### Enemies
-<p> There are now more enemies that the player will encounter to fight. Fret not, though -- the battle logic hasn't changed! Their stats differ from previous enemies' stats, adding variety to the player's adventure </p>.
+<p> There are now more enemies that the player will encounter to fight. Fret not, though -- the battle logic hasn't changed! Their stats differ from previous enemies' stats, adding variety to the player's adventure. </p>
 
 ### Make Peace with Adversaries
-<p> Leverage the previously integrated chat feature with ChatGPT to negotiate peace with your adversaries! Engage in diplomatic conversations to persuade them to abandon hostilities and triumph over the dungeon through diplomacy instead of brute force. </p>.
+<p> Leverage the previously integrated chat feature with ChatGPT to negotiate peace with your adversaries! Engage in diplomatic conversations to persuade them to abandon hostilities and triumph over the dungeon through diplomacy instead of brute force. </p>
 
 ## Bug Fixes
 
